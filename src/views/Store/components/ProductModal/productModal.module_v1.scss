@@ -1,0 +1,22 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/views/Store/components/ProductModal/productModal.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/views/Store/components/ProductModal/productModal.module.scss"
+const __vite__css = ".productModal-module__productInformationContainer___3kqD5 {\n  display: flex;\n  flex-direction: row;\n  justify-content: space-evenly;\n  width: 100%;\n  gap: 20px;\n}\n@media screen and (max-width: 768px) {\n  .productModal-module__productInformationContainer___3kqD5 {\n    flex-direction: column;\n  }\n}\n\n.productModal-module__productLeft___rUxmC {\n  display: block;\n  width: auto;\n  min-width: 60%;\n  text-align: left;\n  background-color: rgba(var(--black), 0.2);\n  border-radius: var(--border-radius);\n  padding: 10px;\n}\n@media screen and (max-width: 768px) {\n  .productModal-module__productLeft___rUxmC {\n    width: unset;\n    background: unset;\n    padding: unset;\n    text-align: center;\n  }\n}\n\n.productModal-module__productRight___anx-w {\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  align-items: center;\n  width: auto;\n  max-width: 40%;\n}\n@media screen and (max-width: 768px) {\n  .productModal-module__productRight___anx-w {\n    display: none;\n  }\n}\n\n.productModal-module__productImageContainer___0nQXI {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  width: 100%;\n  height: 150px;\n}\n\n.productModal-module__productImage___oM-LJ {\n  width: 100%;\n  object-fit: contain;\n  height: 100%;\n}\n\n.productModal-module__productCurrencyImage___Ro7Gh {\n  width: 24px;\n  height: 24px;\n  user-select: none;\n  object-fit: contain;\n}\n\n.productModal-module__productPrice___1g6iJ {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  flex-direction: row;\n  gap: 2px;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const productInformationContainer = "productModal-module__productInformationContainer___3kqD5";
+export const productLeft = "productModal-module__productLeft___rUxmC";
+export const productRight = "productModal-module__productRight___anx-w";
+export const productImageContainer = "productModal-module__productImageContainer___0nQXI";
+export const productImage = "productModal-module__productImage___oM-LJ";
+export const productCurrencyImage = "productModal-module__productCurrencyImage___Ro7Gh";
+export const productPrice = "productModal-module__productPrice___1g6iJ";
+export default {
+	productInformationContainer: productInformationContainer,
+	productLeft: productLeft,
+	productRight: productRight,
+	productImageContainer: productImageContainer,
+	productImage: productImage,
+	productCurrencyImage: productCurrencyImage,
+	productPrice: productPrice
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

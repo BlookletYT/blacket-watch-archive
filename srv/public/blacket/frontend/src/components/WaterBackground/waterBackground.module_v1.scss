@@ -1,0 +1,10 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/WaterBackground/waterBackground.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/WaterBackground/waterBackground.module.scss"
+const __vite__css = ".waterBackground-module__background___qLaES {\n  position: absolute;\n  z-index: -1;\n  width: 100%;\n  height: 100%;\n  background-size: 100px 100px;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const background = "waterBackground-module__background___qLaES";
+export default {
+	background: background
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

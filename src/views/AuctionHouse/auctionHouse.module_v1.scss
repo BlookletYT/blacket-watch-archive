@@ -1,0 +1,32 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/views/AuctionHouse/auctionHouse.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/views/AuctionHouse/auctionHouse.module.scss"
+const __vite__css = ".auctionHouse-module__auctionHouseContainer___UT5zR {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  position: absolute;\n  bottom: 0;\n  height: calc(100% - 150px);\n  width: 100%;\n}\n@media (max-width: 768px) {\n  .auctionHouse-module__auctionHouseContainer___UT5zR {\n    height: 73%;\n    bottom: 10px;\n  }\n}\n\n.auctionHouse-module__auctionHouse___DKMip {\n  width: 95%;\n  height: 95%;\n  background: var(--primary-color);\n  border-radius: var(--border-radius-vh);\n  box-shadow: inset 0 -0.7vh rgba(var(--black), 0.2);\n}\n\n.auctionHouse-module__auctionHouseItemsContainer___8P70k {\n  display: block;\n  height: 100%;\n  overflow-x: hidden;\n  overflow-y: auto;\n  height: 95%;\n  margin-top: 1%;\n  width: 99%;\n}\n@media screen and (max-width: 768px) {\n  .auctionHouse-module__auctionHouseItemsContainer___8P70k {\n    height: 95%;\n    margin-top: 2%;\n    width: 98%;\n  }\n}\n\n.auctionHouse-module__auctionHouseItems___WSWrH {\n  display: flex;\n  justify-content: space-evenly;\n  align-items: center;\n  flex-wrap: wrap;\n  gap: 10px;\n  margin-top: 1%;\n  margin-left: 1%;\n}\n@media screen and (max-width: 768px) {\n  .auctionHouse-module__auctionHouseItems___WSWrH {\n    justify-content: center;\n  }\n}\n\n.auctionHouse-module__diamondPrice___Glbka {\n  height: 25px;\n  margin: 0 6px;\n  width: auto;\n}\n\n.auctionHouse-module__bidsContainer___-nUo8 {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  width: 100%;\n  min-height: 70px;\n  height: auto;\n  max-height: 210px;\n  gap: 10px;\n  overflow-y: auto;\n  overflow-x: hidden;\n}\n\n.auctionHouse-module__bid___dbku2 {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  justify-content: space-between;\n  width: 94%;\n  min-height: 50px;\n  max-height: 50px;\n  padding: 10px;\n  background: var(--background-color);\n  border-radius: var(--border-radius);\n  box-shadow: inset 0 -7px rgba(var(--black), 0.2);\n  transition: background-color 0.2s;\n  cursor: pointer;\n}\n.auctionHouse-module__bid___dbku2[data-top-bidder=true] {\n  outline: gold 3px solid;\n}\n@media (max-width: 768px) {\n  .auctionHouse-module__bid___dbku2 {\n    height: 40px;\n    padding: 5px;\n  }\n}\n.auctionHouse-module__bid___dbku2:hover {\n  background: var(--secondary-color);\n}\n\n.auctionHouse-module__noAuctions___9Ecwo {\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  align-items: center;\n  height: 100%;\n  width: 100%;\n  font-size: 40px;\n  font-weight: 700;\n}\n@media (max-width: 768px) {\n  .auctionHouse-module__noAuctions___9Ecwo {\n    font-size: 25px;\n  }\n}\n\n.auctionHouse-module__noAuctionsImageContainer___NWLTl {\n  position: relative;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  max-width: 400px;\n  min-width: 200px;\n  margin-bottom: 20px;\n}\n@media (max-width: 768px) {\n  .auctionHouse-module__noAuctionsImageContainer___NWLTl {\n    width: 100%;\n  }\n}\n\n.auctionHouse-module__noAuctionsImage___mX1Au {\n  width: 100%;\n  height: auto;\n  padding: 20px 10px 0px 10px;\n}\n@media (max-width: 768px) {\n  .auctionHouse-module__noAuctionsImage___mX1Au {\n    width: 60%;\n  }\n}\n\n.auctionHouse-module__noAuctionsImageOverlay___CA5K4 {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  box-shadow: inset 0 0 8px 8px var(--primary-color);\n}\n\n.auctionHouse-module__auctionLoaderContainer___21yfB {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  height: 100%;\n  width: 100%;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const auctionHouseContainer = "auctionHouse-module__auctionHouseContainer___UT5zR";
+export const auctionHouse = "auctionHouse-module__auctionHouse___DKMip";
+export const auctionHouseItemsContainer = "auctionHouse-module__auctionHouseItemsContainer___8P70k";
+export const auctionHouseItems = "auctionHouse-module__auctionHouseItems___WSWrH";
+export const diamondPrice = "auctionHouse-module__diamondPrice___Glbka";
+export const bidsContainer = "auctionHouse-module__bidsContainer___-nUo8";
+export const bid = "auctionHouse-module__bid___dbku2";
+export const noAuctions = "auctionHouse-module__noAuctions___9Ecwo";
+export const noAuctionsImageContainer = "auctionHouse-module__noAuctionsImageContainer___NWLTl";
+export const noAuctionsImage = "auctionHouse-module__noAuctionsImage___mX1Au";
+export const noAuctionsImageOverlay = "auctionHouse-module__noAuctionsImageOverlay___CA5K4";
+export const auctionLoaderContainer = "auctionHouse-module__auctionLoaderContainer___21yfB";
+export default {
+	auctionHouseContainer: auctionHouseContainer,
+	auctionHouse: auctionHouse,
+	auctionHouseItemsContainer: auctionHouseItemsContainer,
+	auctionHouseItems: auctionHouseItems,
+	diamondPrice: diamondPrice,
+	bidsContainer: bidsContainer,
+	bid: bid,
+	noAuctions: noAuctions,
+	noAuctionsImageContainer: noAuctionsImageContainer,
+	noAuctionsImage: noAuctionsImage,
+	noAuctionsImageOverlay: noAuctionsImageOverlay,
+	auctionLoaderContainer: auctionLoaderContainer
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

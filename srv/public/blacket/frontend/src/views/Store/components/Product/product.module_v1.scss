@@ -1,0 +1,36 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/views/Store/components/Product/product.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/views/Store/components/Product/product.module.scss"
+const __vite__css = ".product-module__product___DtOH3 {\n  position: relative;\n  display: flex;\n  width: 200px;\n  height: 200px;\n  padding: 1rem;\n  border-radius: var(--border-radius);\n  flex-direction: column;\n  text-align: center;\n  justify-content: space-between;\n  align-items: center;\n  box-shadow: inset 0 0 0 3px rgba(var(--black), 0.5);\n  cursor: pointer;\n  overflow: hidden;\n  transition: transform 0.2s;\n}\n@media screen and (max-width: 768px) {\n  .product-module__product___DtOH3 {\n    width: 100%;\n  }\n}\n.product-module__product___DtOH3 > img {\n  transition: 0.2s ease;\n}\n.product-module__product___DtOH3:hover {\n  transform: scale(0.95);\n}\n.product-module__product___DtOH3:active {\n  transform: scale(0.9);\n}\n\n.product-module__productTop___bkBdT {\n  display: flex;\n  flex-direction: column;\n  justify-content: start;\n  align-items: center;\n  gap: 5px;\n}\n\n.product-module__productImageContainer___wYKex {\n  position: relative;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  width: 100%;\n  min-height: 40%;\n  max-height: 50%;\n  height: 100%;\n}\n\n.product-module__productImage___Lv-8U {\n  position: absolute;\n  height: 100%;\n  object-fit: contain;\n  user-select: none;\n  z-index: 1;\n  filter: drop-shadow(2px 3px 2px rgba(var(--black), 0.5));\n}\n\n.product-module__productBottom___KBTeX {\n  display: flex;\n  flex-direction: column;\n  justify-content: end;\n  align-items: center;\n  text-shadow: 0 2px 0 rgba(var(--black), 0.2);\n  user-select: none;\n  user-select: none;\n  min-height: 15%;\n  max-height: 40%;\n  height: auto;\n  width: 100%;\n  margin-bottom: -2%;\n  margin-top: 5%;\n}\n\n.product-module__productTitle___8geHQ {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  width: 200px;\n  height: 25px;\n  font-family: var(--heading-font);\n  text-shadow: 0 2px 0 rgba(var(--black), 0.2);\n  user-select: none;\n  margin-top: -5px;\n}\n\n.product-module__productSubtitle___KZF85 {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  width: 200px;\n  height: 20px;\n  font-weight: 700;\n  text-shadow: 0 2px 0 rgba(var(--black), 0.2);\n  user-select: none;\n}\n\n.product-module__productPrice___jKo0o {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  flex-direction: row;\n  font-size: 20px;\n  font-weight: 700;\n  margin-bottom: -5px;\n  gap: 2px;\n  width: 100%;\n  user-select: none;\n}\n\n.product-module__productSaleText___uc5Dq {\n  font-size: 14px;\n  font-weight: 700;\n  padding: 2px 5px;\n  background-color: #ff4d4d;\n  border-radius: var(--border-radius);\n  user-select: none;\n}\n\n.product-module__productCurrencyImage___XzotK {\n  width: 15%;\n  height: 20px;\n  user-select: none;\n  object-fit: contain;\n}\n\n.product-module__productSubPrice___IKySq {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  gap: 2px;\n  margin-top: 5px;\n  font-size: 10px;\n  opacity: 0.7;\n  user-select: none;\n}\n\n.product-module__productSubTag___1vvMS {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  gap: 5px;\n  font-size: 14px;\n  font-weight: 700;\n  user-select: none;\n  color: #ffd000;\n  text-shadow: 0 0 10px #ffd000;\n  margin-bottom: -5px;\n  margin-top: 2px;\n}\n.product-module__productSubTag___1vvMS > i {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  width: 10px;\n  height: 10px;\n}\n\n.product-module__cornerRibbon___b60VW {\n  --ribbon-width: 105px;\n  --ribbon-height: 85px;\n  --ribbon-offset: -45px;\n  position: absolute;\n  top: -35px;\n  right: var(--ribbon-offset);\n  width: var(--ribbon-width);\n  height: var(--ribbon-height);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  background: linear-gradient(135deg, #ff0000, #be0000);\n  font-weight: 700;\n  font-size: 13px;\n  letter-spacing: 0.4px;\n  white-space: nowrap;\n  text-shadow: 0 2px 0 rgba(var(--black), 0.2);\n  transform: rotate(45deg);\n  transform-origin: center;\n  box-shadow: 0 1px 4px rgba(var(--black), 0.2);\n}\n\n.product-module__cornerRibbonContent___f9s00 {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  position: relative;\n  flex-direction: column;\n  top: 30%;\n  right: 1%;\n  width: 80px;\n  height: 40px;\n  transform: scale(0.9);\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const product = "product-module__product___DtOH3";
+export const productTop = "product-module__productTop___bkBdT";
+export const productImageContainer = "product-module__productImageContainer___wYKex";
+export const productImage = "product-module__productImage___Lv-8U";
+export const productBottom = "product-module__productBottom___KBTeX";
+export const productTitle = "product-module__productTitle___8geHQ";
+export const productSubtitle = "product-module__productSubtitle___KZF85";
+export const productPrice = "product-module__productPrice___jKo0o";
+export const productSaleText = "product-module__productSaleText___uc5Dq";
+export const productCurrencyImage = "product-module__productCurrencyImage___XzotK";
+export const productSubPrice = "product-module__productSubPrice___IKySq";
+export const productSubTag = "product-module__productSubTag___1vvMS";
+export const cornerRibbon = "product-module__cornerRibbon___b60VW";
+export const cornerRibbonContent = "product-module__cornerRibbonContent___f9s00";
+export default {
+	product: product,
+	productTop: productTop,
+	productImageContainer: productImageContainer,
+	productImage: productImage,
+	productBottom: productBottom,
+	productTitle: productTitle,
+	productSubtitle: productSubtitle,
+	productPrice: productPrice,
+	productSaleText: productSaleText,
+	productCurrencyImage: productCurrencyImage,
+	productSubPrice: productSubPrice,
+	productSubTag: productSubTag,
+	cornerRibbon: cornerRibbon,
+	cornerRibbonContent: cornerRibbonContent
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

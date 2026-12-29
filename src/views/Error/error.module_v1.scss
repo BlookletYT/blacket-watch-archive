@@ -1,0 +1,22 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/views/Error/error.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/views/Error/error.module.scss"
+const __vite__css = ".error-module__body___S3HLw {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  flex-direction: column;\n  text-align: center;\n  position: absolute;\n  width: 100%;\n  height: 100%;\n}\n\n.error-module__container___DyjtV {\n  background: var(--primary-color);\n  border-radius: 10px;\n  padding: 25px;\n  max-width: 1000px;\n  box-shadow: inset 0 -8px rgba(0, 0, 0, 0.2), 0 0 4px rgba(0, 0, 0, 0.15);\n  color: var(--accent-color);\n}\n@media screen and (max-width: 1000px) {\n  .error-module__container___DyjtV {\n    padding: 15px;\n    transform: scale(0.95);\n    background: unset;\n    box-shadow: unset;\n  }\n}\n\n.error-module__top___yVkym {\n  font-family: var(--heading-font);\n  font-size: 7.5rem;\n  margin-bottom: 25px;\n  position: relative;\n  bottom: 5px;\n}\n@media (max-width: 1000px) {\n  .error-module__top___yVkym {\n    font-size: 5rem;\n  }\n}\n\n.error-module__imageContainer___aQLKk {\n  position: relative;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  width: 100%;\n}\n\n.error-module__image___BhEsV {\n  width: 100%;\n  height: 450px;\n  padding: 20px 10px 0px 10px;\n  object-fit: contain;\n}\n@media (max-width: 600px) {\n  .error-module__image___BhEsV {\n    height: 300px;\n  }\n}\n\n.error-module__imageOverlay___ao51L {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  box-shadow: inset 0 0 10px 15px var(--primary-color);\n}\n@media (max-width: 1000px) {\n  .error-module__imageOverlay___ao51L {\n    box-shadow: unset;\n  }\n}\n\n.error-module__bottom___N7nM3 {\n  font-size: 2rem;\n  margin-top: 25px;\n}\n@media (max-width: 600px) {\n  .error-module__bottom___N7nM3 {\n    font-size: 1.5rem;\n  }\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const body = "error-module__body___S3HLw";
+export const container = "error-module__container___DyjtV";
+export const top = "error-module__top___yVkym";
+export const imageContainer = "error-module__imageContainer___aQLKk";
+export const image = "error-module__image___BhEsV";
+export const imageOverlay = "error-module__imageOverlay___ao51L";
+export const bottom = "error-module__bottom___N7nM3";
+export default {
+	body: body,
+	container: container,
+	top: top,
+	imageContainer: imageContainer,
+	image: image,
+	imageOverlay: imageOverlay,
+	bottom: bottom
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

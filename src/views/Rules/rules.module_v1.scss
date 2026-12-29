@@ -1,0 +1,14 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/views/Rules/rules.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/views/Rules/rules.module.scss"
+const __vite__css = ".rules-module__container___o6i8t {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  max-width: 1200px;\n  padding: 20px;\n  margin: 0 auto;\n}\n\n.rules-module__rulesContainer___mHE-S {\n  display: flex;\n  flex-direction: column;\n  width: 100%;\n  margin: 0 auto;\n}\n\n.rules-module__button___aaXgq {\n  font-size: 24px;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const container = "rules-module__container___o6i8t";
+export const rulesContainer = "rules-module__rulesContainer___mHE-S";
+export const button = "rules-module__button___aaXgq";
+export default {
+	container: container,
+	rulesContainer: rulesContainer,
+	button: button
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

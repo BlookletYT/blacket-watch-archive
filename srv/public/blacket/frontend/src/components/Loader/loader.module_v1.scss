@@ -1,0 +1,20 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/Loader/loader.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/Loader/loader.module.scss"
+const __vite__css = ".loader-module__loadingModal___KYfkp {\n  display: flex;\n  position: fixed;\n  width: 100%;\n  height: 100%;\n  overflow: hidden;\n  background: rgba(var(--black), 0.6);\n  justify-content: center;\n  align-items: center;\n  z-index: 999;\n}\n\n.loader-module__loaderContainer___YxNiQ {\n  height: 50px;\n  margin-bottom: 30px;\n  position: relative;\n  width: 100%;\n  user-select: none;\n  -webkit-user-select: none;\n}\n\n.loader-module__loader___ozJxu {\n  /* left: calc(50% - 17.5px);\n  position: absolute;\n  top: calc(50% - 20.125px) */\n  position: absolute;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  transform: scale(2);\n}\n\n.loader-module__loaderSpinner___NRsZ8 {\n  width: 40px;\n  padding: 6px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: #fff;\n  --mask:\n      conic-gradient(#0000 10%, #000),\n      linear-gradient(#000 0 0) content-box;\n  -webkit-mask: var(--mask);\n  mask: var(--mask);\n  -webkit-mask-composite: source-out;\n  mask-composite: subtract;\n  animation: loader-module__spinner___EX-MY 1s infinite linear;\n}\n.loader-module__loaderSpinner___NRsZ8[data-motionless=true] {\n  animation: none;\n}\n@keyframes loader-module__spinner___EX-MY {\n  to {\n    transform: rotate(1turn);\n  }\n}\n\n.loader-module__loaderMessage___b4rcJ {\n  margin-top: 80px;\n  font-size: 25px;\n  color: var(--accent-color);\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const loadingModal = "loader-module__loadingModal___KYfkp";
+export const loaderContainer = "loader-module__loaderContainer___YxNiQ";
+export const loader = "loader-module__loader___ozJxu";
+export const loaderSpinner = "loader-module__loaderSpinner___NRsZ8";
+export const spinner = "loader-module__spinner___EX-MY";
+export const loaderMessage = "loader-module__loaderMessage___b4rcJ";
+export default {
+	loadingModal: loadingModal,
+	loaderContainer: loaderContainer,
+	loader: loader,
+	loaderSpinner: loaderSpinner,
+	spinner: spinner,
+	loaderMessage: loaderMessage
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

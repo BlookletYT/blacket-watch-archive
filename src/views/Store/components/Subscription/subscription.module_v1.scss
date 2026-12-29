@@ -1,0 +1,34 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/views/Store/components/Subscription/subscription.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/views/Store/components/Subscription/subscription.module.scss"
+const __vite__css = ".subscription-module__subscription___oxGe6 {\n  width: 300px;\n  height: 400px;\n  margin-top: 30px;\n  position: relative;\n  display: flex;\n  flex-direction: column;\n}\n\n.subscription-module__topContainer___739cI {\n  position: relative;\n  display: flex;\n  justify-content: center;\n  width: 100%;\n  height: 12%;\n}\n\n.subscription-module__top___jFPIa {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  border-radius: var(--border-radius) var(--border-radius) 50% 50%;\n  box-shadow: inset 0 0 0 3px rgba(var(--black), 0.2);\n  z-index: 2;\n}\n\n.subscription-module__image___Sn10X {\n  position: absolute;\n  top: -50px;\n  width: 70px;\n  height: 100px;\n  object-fit: contain;\n  filter: drop-shadow(2px 3px 0 rgba(var(--black), 0.2));\n  user-select: none;\n  z-index: 3;\n}\n\n.subscription-module__name___-rK6I {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  height: 18%;\n  width: 90%;\n  margin: 0 auto;\n  text-align: center;\n  font-family: var(--heading-font);\n  text-shadow: 3px 2px 0 rgba(var(--black), 0.3);\n  z-index: 2;\n  user-select: none;\n}\n\n.subscription-module__description___tapYw {\n  display: flex;\n  flex-direction: column;\n  height: 46%;\n  width: 90%;\n  overflow-y: auto;\n  margin: 0 auto;\n  z-index: 2;\n  padding-bottom: 4%;\n  mask-image: linear-gradient(180deg, #000 80%, transparent);\n  scrollbar-width: none;\n}\n\n.subscription-module__bottom___K6gHS {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  height: 20%;\n  width: 80%;\n  margin: 0 auto;\n  z-index: 2;\n}\n\n.subscription-module__subscribeButton___Hzgtz {\n  flex: 1;\n}\n\n.subscription-module__background___tMHOT {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  opacity: 0.4;\n  border-radius: var(--border-radius);\n  overflow: hidden;\n  pointer-events: none;\n}\n\n.subscription-module__boxShadow___vjz-V {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  border-radius: var(--border-radius);\n  z-index: 2;\n  pointer-events: none;\n}\n\n.subscription-module__backgroundBlooks___5sHUW {\n  position: absolute;\n  width: 200%;\n  height: 200%;\n  background-size: 50px;\n  background-position: -100px -100px;\n  opacity: 0.1;\n  transform: rotate(15deg) scale(1.5);\n  filter: brightness(0);\n}\n\n.subscription-module__categoryRight___Ba8Im {\n  position: absolute;\n  top: 0;\n  right: -100%;\n  width: 100%;\n  height: 100%;\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  align-items: center;\n  gap: 10px;\n}\n\n.subscription-module__lifetimeText___3a56p {\n  font-size: 12px;\n  font-style: italic;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const subscription = "subscription-module__subscription___oxGe6";
+export const topContainer = "subscription-module__topContainer___739cI";
+export const top = "subscription-module__top___jFPIa";
+export const image = "subscription-module__image___Sn10X";
+export const name = "subscription-module__name___-rK6I";
+export const description = "subscription-module__description___tapYw";
+export const bottom = "subscription-module__bottom___K6gHS";
+export const subscribeButton = "subscription-module__subscribeButton___Hzgtz";
+export const background = "subscription-module__background___tMHOT";
+export const boxShadow = "subscription-module__boxShadow___vjz-V";
+export const backgroundBlooks = "subscription-module__backgroundBlooks___5sHUW";
+export const categoryRight = "subscription-module__categoryRight___Ba8Im";
+export const lifetimeText = "subscription-module__lifetimeText___3a56p";
+export default {
+	subscription: subscription,
+	topContainer: topContainer,
+	top: top,
+	image: image,
+	name: name,
+	description: description,
+	bottom: bottom,
+	subscribeButton: subscribeButton,
+	background: background,
+	boxShadow: boxShadow,
+	backgroundBlooks: backgroundBlooks,
+	categoryRight: categoryRight,
+	lifetimeText: lifetimeText
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

@@ -1,0 +1,14 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/views/Settings/components/Sections/Social/social.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/views/Settings/components/Sections/Social/social.module.scss"
+const __vite__css = ".social-module__blocksContainer___REiVR {\n  display: flex;\n  flex-direction: column;\n  gap: 5px;\n}\n\n.social-module__blockedUser___q6fwj {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  padding: 5px;\n  background: var(--background-color);\n  border-radius: var(--border-radius);\n  text-decoration: none;\n  transition: filter 0.2s;\n}\n.social-module__blockedUser___q6fwj:hover {\n  filter: brightness(1.2);\n}\n.social-module__blockedUser___q6fwj:active {\n  filter: brightness(0.9);\n}\n\n.social-module__blockedAvatar___63E24 {\n  width: 40px;\n  height: 40px;\n  margin-right: 10px;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const blocksContainer = "social-module__blocksContainer___REiVR";
+export const blockedUser = "social-module__blockedUser___q6fwj";
+export const blockedAvatar = "social-module__blockedAvatar___63E24";
+export default {
+	blocksContainer: blocksContainer,
+	blockedUser: blockedUser,
+	blockedAvatar: blockedAvatar
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

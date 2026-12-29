@@ -1,0 +1,12 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/stores/InsanePullStore/insanePullStore.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/stores/InsanePullStore/insanePullStore.module.scss"
+const __vite__css = ".insanePullStore-module__room___1usSz {\n  position: fixed;\n  inset: 0;\n  z-index: 9998;\n  background-color: black;\n}\n\n.insanePullStore-module__video___4KSKK {\n  position: fixed;\n  inset: 0;\n  width: 100vw;\n  height: 100vh;\n  z-index: 9999;\n  opacity: 0;\n  object-fit: cover;\n  transition: opacity 1s linear;\n  will-change: transform, opacity;\n  transform: translateZ(0);\n  pointer-events: none;\n  user-select: none;\n  filter: saturate(1.5);\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const room = "insanePullStore-module__room___1usSz";
+export const video = "insanePullStore-module__video___4KSKK";
+export default {
+	room: room,
+	video: video
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

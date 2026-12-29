@@ -1,0 +1,14 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/ZoeySign/zoeySign.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/ZoeySign/zoeySign.module.scss"
+const __vite__css = ".zoeySign-module__imageContainer___nwmGF {\n  position: relative;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  width: 100%;\n}\n\n.zoeySign-module__image___whgXy {\n  width: 100%;\n  height: 100%;\n  object-fit: contain;\n  user-select: none;\n}\n\n.zoeySign-module__textOverlay___PXIa- {\n  position: absolute;\n  width: 90%;\n  height: 20%;\n  top: 4%;\n  margin-right: 3%;\n  font-family: var(--heading-font);\n  transform: rotate(-4deg) scale(0.95);\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  text-shadow: 5px 5px 0px #895b50; /* 135-degree angle shadow */\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const imageContainer = "zoeySign-module__imageContainer___nwmGF";
+export const image = "zoeySign-module__image___whgXy";
+export const textOverlay = "zoeySign-module__textOverlay___PXIa-";
+export default {
+	imageContainer: imageContainer,
+	image: image,
+	textOverlay: textOverlay
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

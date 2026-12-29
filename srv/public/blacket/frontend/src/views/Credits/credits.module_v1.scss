@@ -1,0 +1,24 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/views/Credits/credits.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/views/Credits/credits.module.scss"
+const __vite__css = ".credits-module__container___2oV-B {\n  display: flex;\n  flex-direction: row;\n  justify-content: space-evenly;\n  margin: 20px 5% 10px;\n  flex-wrap: wrap;\n  gap: 10px;\n  padding-bottom: 20px;\n}\n@media screen and (max-width: 768px) {\n  .credits-module__container___2oV-B {\n    flex-direction: column;\n  }\n}\n\n.credits-module__creditContainer___sue-d {\n  display: flex;\n  flex-direction: row;\n  width: 450px;\n  height: 125px;\n  padding: 10px 10px 15px;\n  background: var(--primary-color);\n  border-radius: var(--border-radius);\n  text-decoration: none;\n  box-shadow: inset 0 -5px rgba(var(--black), 0.2);\n  cursor: pointer;\n  transition: 0.2s transform;\n}\n@media screen and (max-width: 768px) {\n  .credits-module__creditContainer___sue-d {\n    width: auto;\n  }\n}\n.credits-module__creditContainer___sue-d:hover {\n  transform: scale(0.95);\n}\n.credits-module__creditContainer___sue-d:active {\n  transform: scale(0.9);\n}\n\n.credits-module__creditAvatar___Jxuo5 {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  width: 125px;\n  height: 100%;\n}\n.credits-module__creditAvatar___Jxuo5 > img {\n  width: 100%;\n  height: 100%;\n  -o-object-fit: contain;\n  object-fit: contain;\n}\n.credits-module__creditAvatar___Jxuo5 > video {\n  width: 100%;\n  height: 100%;\n  -o-object-fit: contain;\n  object-fit: contain;\n}\n\n.credits-module__creditRightSide___Yh0Vb {\n  display: flex;\n  flex-direction: column;\n  justify-content: left;\n  margin-left: 7px;\n  flex-grow: 1;\n}\n@media screen and (max-width: 768px) {\n  .credits-module__creditRightSide___Yh0Vb {\n    margin-left: 10px;\n  }\n}\n\n.credits-module__creditUsername___w5PzQ {\n  font-size: 30px;\n  justify-content: unset !important;\n}\n\n.credits-module__creditDescription___vkcPU {\n  font-size: 15px;\n  margin-left: 2px;\n  overflow: hidden;\n  max-width: 300px;\n  height: 100%;\n  mask-image: linear-gradient(180deg, #000 40%, transparent);\n}\n\n.credits-module__creditModalAvatarContainer___H7Joo {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  width: 50px;\n  height: 50px;\n  margin-right: 5px;\n  user-select: none;\n}\n\n.credits-module__creditModalAvatar___nU5S0 {\n  width: 100%;\n  height: 100%;\n  object-fit: contain;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const container = "credits-module__container___2oV-B";
+export const creditContainer = "credits-module__creditContainer___sue-d";
+export const creditAvatar = "credits-module__creditAvatar___Jxuo5";
+export const creditRightSide = "credits-module__creditRightSide___Yh0Vb";
+export const creditUsername = "credits-module__creditUsername___w5PzQ";
+export const creditDescription = "credits-module__creditDescription___vkcPU";
+export const creditModalAvatarContainer = "credits-module__creditModalAvatarContainer___H7Joo";
+export const creditModalAvatar = "credits-module__creditModalAvatar___nU5S0";
+export default {
+	container: container,
+	creditContainer: creditContainer,
+	creditAvatar: creditAvatar,
+	creditRightSide: creditRightSide,
+	creditUsername: creditUsername,
+	creditDescription: creditDescription,
+	creditModalAvatarContainer: creditModalAvatarContainer,
+	creditModalAvatar: creditModalAvatar
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

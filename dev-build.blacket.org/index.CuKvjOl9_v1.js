@@ -1,0 +1,1 @@
+import{n as s,j as n,M as r,o as a,m as c,p as e,G as i}from"./index.BJU3SOga.js";function o({onClick:o,children:l}){const d=s(s=>s.closeModal);return n.jsxs(n.Fragment,{children:[n.jsx(r,{children:"Error"}),n.jsx(a,{children:l||c.DEFAULT}),n.jsx(e,{children:n.jsx(i,{onClick:()=>{o&&o(),d()},children:"Okay"})})]})}export{o as E};

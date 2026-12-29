@@ -1,0 +1,24 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/views/Store/components/Category/category.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/views/Store/components/Category/category.module.scss"
+const __vite__css = ".category-module__container___DFmel {\n  display: flex;\n  flex-wrap: wrap;\n  flex-direction: column;\n  text-align: left;\n  padding: 10px 20px;\n  background: var(--primary-color);\n  border-radius: var(--border-radius);\n  box-shadow: inset 0 -5px rgba(var(--black), 0.2), 0 0 3px rgba(var(--black), 0.15);\n}\n@media screen and (max-width: 768px) {\n  .category-module__container___DFmel {\n    text-align: center;\n  }\n}\n\n.category-module__title___qKIC6 {\n  font-size: 2.7rem;\n  font-family: var(--heading-font);\n  width: 100%;\n}\n@media screen and (max-width: 768px) {\n  .category-module__title___qKIC6 {\n    font-size: 2rem;\n  }\n}\n\n.category-module__subTitle___IKGZz {\n  font-size: 1rem;\n  color: rgba(var(--white), 0.8);\n  margin-top: 3px;\n  width: 100%;\n}\n\n.category-module__divider___pAKts {\n  width: 100%;\n  height: 5px;\n  opacity: 0.1;\n  border-radius: var(--border-radius);\n  background: var(--accent-color);\n  margin-top: 10px;\n}\n\n.category-module__products___Hg8PH {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 20px;\n  margin-top: 15px;\n  margin-bottom: 15px;\n  width: 100%;\n}\n@media screen and (max-width: 768px) {\n  .category-module__products___Hg8PH {\n    justify-content: center;\n    align-items: center;\n  }\n}\n\n.category-module__top___dAT5v {\n  display: flex;\n  flex-direction: row;\n  justify-content: space-between;\n  align-items: center;\n  width: 100%;\n}\n@media screen and (max-width: 768px) {\n  .category-module__top___dAT5v {\n    flex-direction: column;\n    gap: 10px;\n  }\n}\n\n.category-module__topText___FzCYd {\n  display: flex;\n  flex-direction: column;\n}\n\n.category-module__right___4YQhX {\n  display: flex;\n  gap: 10px;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const container = "category-module__container___DFmel";
+export const title = "category-module__title___qKIC6";
+export const subTitle = "category-module__subTitle___IKGZz";
+export const divider = "category-module__divider___pAKts";
+export const products = "category-module__products___Hg8PH";
+export const top = "category-module__top___dAT5v";
+export const topText = "category-module__topText___FzCYd";
+export const right = "category-module__right___4YQhX";
+export default {
+	container: container,
+	title: title,
+	subTitle: subTitle,
+	divider: divider,
+	products: products,
+	top: top,
+	topText: topText,
+	right: right
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

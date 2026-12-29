@@ -1,0 +1,10 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/Wave/wave.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/Wave/wave.module.scss"
+const __vite__css = ".wave-module__wave___r9JuJ {\n  display: block;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const wave = "wave-module__wave___r9JuJ";
+export default {
+	wave: wave
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

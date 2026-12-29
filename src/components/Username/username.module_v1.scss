@@ -1,0 +1,10 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/Username/username.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/Username/username.module.scss"
+const __vite__css = ".username-module__badge___nI299 {\n  display: inline-flex;\n  flex: 0 0 auto;\n  align-items: center;\n  border-radius: 4px;\n  padding: 2px 4px;\n  -webkit-margin-start: 4px;\n  margin-inline-start: 4px;\n  margin-left: 0.3em;\n  background: var(--secondary-color);\n  color: white;\n  flex-shrink: 0;\n  text-indent: 0;\n  vertical-align: top;\n  box-shadow: inset 0 0 0 0.05em rgba(var(--black), 0.4);\n}\n.username-module__badge___nI299 > span {\n  position: relative;\n  font-size: 0.8em;\n  line-height: 1em;\n  font-weight: 700;\n  vertical-align: top;\n  font-family: var(--paragraph-font) !important;\n  transform: scale(0.9);\n  margin: 0.05em;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const badge = "username-module__badge___nI299";
+export default {
+	badge: badge
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

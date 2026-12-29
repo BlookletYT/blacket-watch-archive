@@ -1,0 +1,10 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/ErrorContainer/errorContainer.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/ErrorContainer/errorContainer.module.scss"
+const __vite__css = ".errorContainer-module__errorContainer___XVooI {\n  align-items: center;\n  border: 2px solid #ce1313;\n  border-radius: var(--border-radius);\n  display: flex;\n  flex-direction: row;\n  margin: auto auto 20px;\n  max-width: 330px;\n  width: 80%;\n}\n.errorContainer-module__errorContainer___XVooI > i {\n  color: #ce1313;\n  margin-left: 13px;\n  margin-right: 13px;\n  min-width: 20px;\n  -webkit-user-select: none;\n  user-select: none;\n  font-size: 20px;\n}\n.errorContainer-module__errorContainer___XVooI > div {\n  color: var(--accent-color);\n  font-size: 16px;\n  margin: 5px 5px 5px;\n  text-align: left;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const errorContainer = "errorContainer-module__errorContainer___XVooI";
+export default {
+	errorContainer: errorContainer
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

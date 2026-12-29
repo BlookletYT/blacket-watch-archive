@@ -1,0 +1,28 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/ItemContainer/components/InventoryItem/inventoryItemVh.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/ItemContainer/components/InventoryItem/inventoryItemVh.module.scss"
+const __vite__css = ".inventoryItemVh-module__blook___UluJu {\n  min-width: 6vh;\n  min-height: 7vh;\n  box-sizing: border-box;\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  position: relative;\n  cursor: pointer;\n  -webkit-user-select: none;\n  -moz-user-select: none;\n  user-select: none;\n  outline: none;\n  will-change: transform;\n  transition: transform 0.2s;\n}\n.inventoryItemVh-module__blook___UluJu .inventoryItemVh-module__blookLock___LoAYH {\n  position: absolute;\n  font-size: 2.4vh;\n  opacity: 0.5;\n  top: 55%;\n  left: 50%;\n  transform: translate(-50%, -50%);\n}\n.inventoryItemVh-module__blook___UluJu .inventoryItemVh-module__blookQuantity___iS3uf {\n  position: absolute;\n  font-family: var(--heading-font);\n  font-size: 1.2vh;\n  -webkit-text-stroke: #000000 0.1vh;\n  border-radius: var(--border-radius-vh);\n  padding: 0 0.5vh;\n  height: 1.5vh;\n  line-height: 1.5vh;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  bottom: 0.2vh;\n  left: -0.2vh;\n}\n.inventoryItemVh-module__blook___UluJu .inventoryItemVh-module__blookQuantityImage___-l8Pu {\n  position: absolute;\n  width: 2vh;\n  height: 2vh;\n  object-fit: contain;\n  z-index: 0;\n}\n.inventoryItemVh-module__blook___UluJu .inventoryItemVh-module__blookQuantityText___Yhxb3 {\n  position: absolute;\n  z-index: 1;\n}\n.inventoryItemVh-module__blook___UluJu:hover {\n  transform: scale(0.95);\n}\n.inventoryItemVh-module__blook___UluJu:active {\n  transform: scale(0.9);\n}\n.inventoryItemVh-module__blook___UluJu[data-locked=true] {\n  cursor: not-allowed;\n}\n.inventoryItemVh-module__blook___UluJu[data-locked=true]:hover, .inventoryItemVh-module__blook___UluJu[data-locked=true]:active {\n  transform: scale(1);\n}\n.inventoryItemVh-module__blook___UluJu[data-selectable=false] {\n  cursor: unset;\n}\n.inventoryItemVh-module__blook___UluJu[data-selectable=false]:hover, .inventoryItemVh-module__blook___UluJu[data-selectable=false]:active {\n  transform: scale(1);\n}\n\n.inventoryItemVh-module__blookImage___yBUov {\n  height: 6.5vh;\n}\n.inventoryItemVh-module__blookImage___yBUov[data-locked=true] {\n  filter: brightness(0.1) grayscale(1);\n  -webkit-filter: brightness(0.1) grayscale(1);\n}\n\n.inventoryItemVh-module__itemImage___YHckA {\n  position: relative;\n  width: 100%;\n  height: 100%;\n  filter: drop-shadow(-0.1vh 0.2vh 0 rgba(var(--black), 0.5));\n  object-fit: contain;\n  -o-object-fit: contain;\n}\n\n.inventoryItemVh-module__itemBackground___ByQ8- {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  opacity: 0.5;\n  z-index: -1;\n}\n\n.inventoryItemVh-module__itemBackgroundOverlay___n2o4y {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  z-index: -1;\n  mask-size: cover;\n  -webkit-mask-size: cover;\n  mask-repeat: no-repeat;\n  -webkit-mask-repeat: no-repeat;\n}\n\n.inventoryItemVh-module__itemQuantity___QlJYf {\n  position: absolute;\n  font-family: var(--heading-font);\n  font-size: 1.2vh;\n  -webkit-text-stroke: #000000 0.1vh;\n  border-radius: var(--border-radius);\n  padding: 0 0.5vh;\n  height: 1.5vh;\n  line-height: 1.5vh;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  bottom: 0.2vh;\n  left: -0.2vh;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const blook = "inventoryItemVh-module__blook___UluJu";
+export const blookLock = "inventoryItemVh-module__blookLock___LoAYH";
+export const blookQuantity = "inventoryItemVh-module__blookQuantity___iS3uf";
+export const blookQuantityImage = "inventoryItemVh-module__blookQuantityImage___-l8Pu";
+export const blookQuantityText = "inventoryItemVh-module__blookQuantityText___Yhxb3";
+export const blookImage = "inventoryItemVh-module__blookImage___yBUov";
+export const itemImage = "inventoryItemVh-module__itemImage___YHckA";
+export const itemBackground = "inventoryItemVh-module__itemBackground___ByQ8-";
+export const itemBackgroundOverlay = "inventoryItemVh-module__itemBackgroundOverlay___n2o4y";
+export const itemQuantity = "inventoryItemVh-module__itemQuantity___QlJYf";
+export default {
+	blook: blook,
+	blookLock: blookLock,
+	blookQuantity: blookQuantity,
+	blookQuantityImage: blookQuantityImage,
+	blookQuantityText: blookQuantityText,
+	blookImage: blookImage,
+	itemImage: itemImage,
+	itemBackground: itemBackground,
+	itemBackgroundOverlay: itemBackgroundOverlay,
+	itemQuantity: itemQuantity
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

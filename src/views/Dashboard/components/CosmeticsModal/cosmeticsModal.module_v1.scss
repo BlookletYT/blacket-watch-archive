@@ -1,0 +1,30 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/views/Dashboard/components/CosmeticsModal/cosmeticsModal.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/views/Dashboard/components/CosmeticsModal/cosmeticsModal.module.scss"
+const __vite__css = ".cosmeticsModal-module__holder___5C6F- {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 7px;\n}\n.cosmeticsModal-module__holder___5C6F-[data-column=true] {\n  flex-direction: column;\n}\n\n.cosmeticsModal-module__bannerContainer___U-se3 {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  justify-content: center;\n  width: 380px;\n  padding: 20px 30px;\n  width: auto;\n  background: rgba(var(--black), 0.2);\n  border-radius: var(--border-radius);\n  flex-direction: column;\n  cursor: pointer;\n  transition: transform 0.2s;\n}\n.cosmeticsModal-module__bannerContainer___U-se3:hover {\n  transform: scale(0.95);\n}\n.cosmeticsModal-module__bannerContainer___U-se3:active {\n  transform: scale(0.9);\n}\n\n.cosmeticsModal-module__bannerName___-9uLD {\n  font-size: 25px;\n  font-weight: 700;\n}\n\n.cosmeticsModal-module__bannerImage___ufnTu {\n  width: 85%;\n  height: 85%;\n  object-fit: contain;\n}\n\n.cosmeticsModal-module__titleContainer___L9R1Z {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  padding: 5px;\n  border-radius: var(--border-radius);\n  width: 380px;\n  background: rgba(var(--black), 0.2);\n  cursor: pointer;\n  transition: transform 0.2s;\n  font-size: 25px;\n}\n.cosmeticsModal-module__titleContainer___L9R1Z:hover {\n  transform: scale(0.95);\n}\n.cosmeticsModal-module__titleContainer___L9R1Z:active {\n  transform: scale(0.9);\n}\n\n.cosmeticsModal-module__fontContainer___Lw8Rv {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  padding: 5px;\n  border-radius: var(--border-radius);\n  width: 380px;\n  background: rgba(var(--black), 0.2);\n  cursor: pointer;\n  transition: transform 0.2s;\n  font-size: 25px;\n}\n.cosmeticsModal-module__fontContainer___Lw8Rv:hover {\n  transform: scale(0.95);\n}\n.cosmeticsModal-module__fontContainer___Lw8Rv:active {\n  transform: scale(0.9);\n}\n\n.cosmeticsModal-module__colorCategoryHolder___LGw1H {\n  height: 100%;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  flex-direction: column;\n}\n\n.cosmeticsModal-module__gradientPicker___-ssyc {\n  position: relative;\n  display: flex;\n  flex-direction: row;\n  width: 380px;\n  background: linear-gradient(90deg, #000, #fff);\n  height: 40px;\n  margin: 10px 0;\n  box-shadow: 0 0 10px rgba(var(--white), 0.2);\n}\n@media screen and (max-width: 768px) {\n  .cosmeticsModal-module__gradientPicker___-ssyc {\n    width: 320px;\n  }\n}\n\n.cosmeticsModal-module__gradientPoint___JLFHF {\n  position: absolute;\n  width: 10px;\n  height: 100%;\n  cursor: pointer;\n  border: 1px solid;\n}\n\n.cosmeticsModal-module__usernameWouldLookLike___Xuzme {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  width: 100%;\n  margin-bottom: 5px;\n}\n\n.cosmeticsModal-module__topBlook___M4I4O {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  width: 60px;\n  height: 70px;\n  cursor: pointer;\n  transition: transform 0.2s;\n}\n.cosmeticsModal-module__topBlook___M4I4O:hover {\n  transform: scale(0.95);\n}\n.cosmeticsModal-module__topBlook___M4I4O:active {\n  transform: scale(0.9);\n}\n.cosmeticsModal-module__topBlook___M4I4O > img {\n  width: 100%;\n  height: 100%;\n  object-fit: contain;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const holder = "cosmeticsModal-module__holder___5C6F-";
+export const bannerContainer = "cosmeticsModal-module__bannerContainer___U-se3";
+export const bannerName = "cosmeticsModal-module__bannerName___-9uLD";
+export const bannerImage = "cosmeticsModal-module__bannerImage___ufnTu";
+export const titleContainer = "cosmeticsModal-module__titleContainer___L9R1Z";
+export const fontContainer = "cosmeticsModal-module__fontContainer___Lw8Rv";
+export const colorCategoryHolder = "cosmeticsModal-module__colorCategoryHolder___LGw1H";
+export const gradientPicker = "cosmeticsModal-module__gradientPicker___-ssyc";
+export const gradientPoint = "cosmeticsModal-module__gradientPoint___JLFHF";
+export const usernameWouldLookLike = "cosmeticsModal-module__usernameWouldLookLike___Xuzme";
+export const topBlook = "cosmeticsModal-module__topBlook___M4I4O";
+export default {
+	holder: holder,
+	bannerContainer: bannerContainer,
+	bannerName: bannerName,
+	bannerImage: bannerImage,
+	titleContainer: titleContainer,
+	fontContainer: fontContainer,
+	colorCategoryHolder: colorCategoryHolder,
+	gradientPicker: gradientPicker,
+	gradientPoint: gradientPoint,
+	usernameWouldLookLike: usernameWouldLookLike,
+	topBlook: topBlook
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

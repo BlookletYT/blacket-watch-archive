@@ -1,0 +1,12 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/Joystick/joystick.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/Joystick/joystick.module.scss"
+const __vite__css = ".joystick-module__base___qIV5N {\n  width: 150px;\n  height: 150px;\n  background: rgba(var(--black), 0.5);\n  border-radius: 50%;\n  position: fixed;\n  bottom: 20px;\n  left: 20px;\n  touch-action: none;\n  user-select: none;\n}\n\n.joystick-module__thumb___uGNik {\n  width: 50px;\n  height: 50px;\n  background: rgba(var(--white), 0.8);\n  border-radius: 50%;\n  position: absolute;\n  top: 50%;\n  left: 50%;\n  transform: translate(-50%, -50%);\n  transition: transform 0.1s ease-out;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const base = "joystick-module__base___qIV5N";
+export const thumb = "joystick-module__thumb___uGNik";
+export default {
+	base: base,
+	thumb: thumb
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

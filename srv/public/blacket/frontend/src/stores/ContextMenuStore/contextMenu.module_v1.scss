@@ -1,0 +1,20 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/stores/ContextMenuStore/contextMenu.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/stores/ContextMenuStore/contextMenu.module.scss"
+const __vite__css = ".contextMenu-module__container___pLLxj {\n  position: fixed;\n  background: var(--primary-color);\n  width: 250px;\n  height: fit-content;\n  z-index: 998;\n  display: flex;\n  flex-direction: column;\n  box-shadow: inset 0 -7px rgba(var(--black), 0.2), 0 0 4px rgba(var(--black), 0.15);\n  padding: 2px 0 7px 0;\n  border-radius: var(--border-radius);\n}\n@media (max-width: 768px) {\n  .contextMenu-module__container___pLLxj {\n    bottom: 0;\n    width: 100%;\n    box-shadow: unset;\n    padding: 5px 0 5px 0;\n    border-radius: unset;\n    animation: contextMenu-module__slideInFromBottom___OSlxe 0.3s ease;\n  }\n  @keyframes contextMenu-module__slideInFromBottom___OSlxe {\n    0% {\n      transform: translateY(100%);\n    }\n    100% {\n      transform: translateY(0);\n    }\n  }\n}\n\n.contextMenu-module__item___hwRxe {\n  display: flex;\n  align-items: center;\n  flex-direction: row;\n  padding: 10px;\n  color: var(--accent-color);\n  border-radius: var(--border-radius);\n  cursor: pointer;\n}\n.contextMenu-module__item___hwRxe:hover {\n  background: var(--accent-color);\n  color: var(--primary-color);\n}\n.contextMenu-module__item___hwRxe > span {\n  width: 100%;\n}\n.contextMenu-module__item___hwRxe > i {\n  margin-left: 10px;\n}\n.contextMenu-module__item___hwRxe > img {\n  width: 20px;\n  height: 20px;\n  object-fit: contain;\n}\n@media (max-width: 768px) {\n  .contextMenu-module__item___hwRxe {\n    border-radius: unset;\n  }\n}\n\n.contextMenu-module__divider___is3MV {\n  height: 2px;\n  background: var(--accent-color);\n  margin: 5px;\n  border-radius: var(--border-radius);\n  opacity: 0.25;\n}\n\n.contextMenu-module__mobileModal___9-fcV {\n  display: none;\n}\n@media (max-width: 768px) {\n  .contextMenu-module__mobileModal___9-fcV {\n    display: block;\n    position: fixed;\n    z-index: 15;\n    left: 0;\n    top: 0;\n    opacity: 1;\n    width: 100%;\n    height: 100%;\n    overflow: auto;\n    background-color: rgba(var(--black), 0);\n    animation: contextMenu-module__fadeBackgroundIn___GTM95 0.3s ease forwards;\n  }\n  @keyframes contextMenu-module__fadeBackgroundIn___GTM95 {\n    0% {\n      background-color: rgba(var(--black), 0);\n    }\n    100% {\n      background-color: rgba(var(--black), 0.6);\n    }\n  }\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const container = "contextMenu-module__container___pLLxj";
+export const slideInFromBottom = "contextMenu-module__slideInFromBottom___OSlxe";
+export const item = "contextMenu-module__item___hwRxe";
+export const divider = "contextMenu-module__divider___is3MV";
+export const mobileModal = "contextMenu-module__mobileModal___9-fcV";
+export const fadeBackgroundIn = "contextMenu-module__fadeBackgroundIn___GTM95";
+export default {
+	container: container,
+	slideInFromBottom: slideInFromBottom,
+	item: item,
+	divider: divider,
+	mobileModal: mobileModal,
+	fadeBackgroundIn: fadeBackgroundIn
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

@@ -1,0 +1,30 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/Blook/blook.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/Blook/blook.module.scss"
+const __vite__css = ".blook-module__blook___K0cuI {\n  display: flex;\n  position: relative;\n  height: 100%;\n}\n\n.blook-module__content___g78-Z {\n  display: contents;\n}\n\n.blook-module__fixedBox___AvwuO {\n  aspect-ratio: 900/1035;\n}\n.blook-module__fixedBox___AvwuO .blook-module__overflowContent___ZV86z {\n  position: absolute;\n  top: 0;\n  left: 50%;\n  height: 100%;\n  transform: translateX(-50%);\n  pointer-events: none;\n}\n.blook-module__fixedBox___AvwuO .blook-module__overflowContent___ZV86z .blook-module__image___M5zLa {\n  width: auto;\n  max-width: none;\n}\n\n.blook-module__overlay___pfU5e {\n  position: absolute;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  background: radial-gradient(circle, rgba(var(--white), 0.6), rgba(var(--white), 0.1));\n  pointer-events: none;\n  background-size: 200% 200%;\n  background-repeat: no-repeat;\n  animation: blook-module__gradient___Rdfmb 4s infinite ease-in-out;\n  mask-size: 100% 100%;\n  z-index: 1;\n}\n@keyframes blook-module__gradient___Rdfmb {\n  0% {\n    background-position: 0% 0%;\n  }\n  50% {\n    background-position: 100% 100%;\n  }\n  100% {\n    background-position: 0% 0%;\n  }\n}\n\n.blook-module__shimmerOverlay___dhwiY {\n  position: absolute;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  pointer-events: none;\n  mask-size: 100% 100%;\n}\n.blook-module__shimmerOverlay___dhwiY::after {\n  content: \"\";\n  position: absolute;\n  top: 0;\n  left: -200%;\n  width: 30%;\n  height: 100%;\n  background: white;\n  animation: blook-module__shimmer___Kf9ZP 3s linear infinite;\n  transform: skewX(-45deg);\n  filter: blur(4px);\n}\n@keyframes blook-module__shimmer___Kf9ZP {\n  0% {\n    left: -200%;\n  }\n  33% {\n    left: 200%;\n  }\n  100% {\n    left: 200%;\n  }\n}\n\n.blook-module__image___M5zLa {\n  width: 100%;\n  height: 100%;\n  object-fit: contain;\n}\n\n.blook-module__customIndicatorContainer___R-xTE {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  pointer-events: none;\n  z-index: 1;\n}\n\n.blook-module__customIndicator___ZiaW6 {\n  position: absolute;\n  bottom: -0.5vh;\n  left: -0.5vh;\n  width: 2.5vh;\n  height: 2.5vh;\n  background: white;\n  border-radius: 50%;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n.blook-module__customIndicator___ZiaW6 > span {\n  position: absolute;\n  font-size: 2vh;\n  color: black;\n  font-family: var(--heading-font);\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const blook = "blook-module__blook___K0cuI";
+export const content = "blook-module__content___g78-Z";
+export const fixedBox = "blook-module__fixedBox___AvwuO";
+export const overflowContent = "blook-module__overflowContent___ZV86z";
+export const image = "blook-module__image___M5zLa";
+export const overlay = "blook-module__overlay___pfU5e";
+export const gradient = "blook-module__gradient___Rdfmb";
+export const shimmerOverlay = "blook-module__shimmerOverlay___dhwiY";
+export const shimmer = "blook-module__shimmer___Kf9ZP";
+export const customIndicatorContainer = "blook-module__customIndicatorContainer___R-xTE";
+export const customIndicator = "blook-module__customIndicator___ZiaW6";
+export default {
+	blook: blook,
+	content: content,
+	fixedBox: fixedBox,
+	overflowContent: overflowContent,
+	image: image,
+	overlay: overlay,
+	gradient: gradient,
+	shimmerOverlay: shimmerOverlay,
+	shimmer: shimmer,
+	customIndicatorContainer: customIndicatorContainer,
+	customIndicator: customIndicator
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

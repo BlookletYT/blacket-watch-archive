@@ -1,0 +1,14 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/Background/background.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/Background/background.module.scss"
+const __vite__css = ".background-module__background___yvDJq {\n  --blooks-transform: translate(-50%, -50%) rotate(15deg);\n  position: fixed;\n  width: 100vw;\n  height: 100%;\n  left: 0;\n  top: 0;\n  overflow: hidden;\n  z-index: -2;\n}\n\n.background-module__backgroundBlooks___YgbtJ {\n  position: absolute;\n  width: 200%;\n  height: 200%;\n  top: 50%;\n  left: 50%;\n  background-size: 100px;\n  background-position: -100px -100px;\n  opacity: var(--background-opacity);\n  -webkit-transform: var(--blooks-transform);\n  transform: var(--blooks-transform);\n  -webkit-filter: brightness(100);\n  filter: brightness(100);\n  -webkit-backface-visibility: hidden;\n  backface-visibility: hidden;\n}\n\n.background-module__backgroundGradient___femUm {\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  top: 0;\n  left: 0;\n  background: -webkit-linear-gradient(140deg, var(--background-gradient-stops));\n  background: linear-gradient(140deg, var(--background-gradient-stops));\n  z-index: 1;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const background = "background-module__background___yvDJq";
+export const backgroundBlooks = "background-module__backgroundBlooks___YgbtJ";
+export const backgroundGradient = "background-module__backgroundGradient___femUm";
+export default {
+	background: background,
+	backgroundBlooks: backgroundBlooks,
+	backgroundGradient: backgroundGradient
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

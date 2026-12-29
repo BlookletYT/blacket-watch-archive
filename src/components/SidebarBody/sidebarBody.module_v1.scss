@@ -1,0 +1,10 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/SidebarBody/sidebarBody.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/SidebarBody/sidebarBody.module.scss"
+const __vite__css = ".sidebarBody-module__sidebarBody___5HlUI {\n  position: absolute;\n  top: 0;\n  left: calc(50% + var(--sidebar-width) / 2);\n  width: calc(100% - var(--sidebar-width));\n  height: 100%;\n  transform: translateX(-50%);\n}\n@media only screen and (max-width: 850px) {\n  .sidebarBody-module__sidebarBody___5HlUI {\n    left: 50%;\n    width: 100%;\n  }\n  .sidebarBody-module__sidebarBody___5HlUI[data-push=true] {\n    top: 40px;\n  }\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const sidebarBody = "sidebarBody-module__sidebarBody___5HlUI";
+export default {
+	sidebarBody: sidebarBody
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

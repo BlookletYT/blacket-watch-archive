@@ -1,0 +1,10 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/PageHeader/pageHeader.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/PageHeader/pageHeader.module.scss"
+const __vite__css = ".pageHeader-module__pageHeader___d7jji {\n  font-family: var(--heading-font);\n  font-size: 44px;\n  color: var(--accent-color);\n  margin: 15px 5% 15px;\n}\n@media (max-width: 768px) {\n  .pageHeader-module__pageHeader___d7jji {\n    font-size: 36px;\n    margin: 15px 5% 20px;\n    text-align: center;\n  }\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const pageHeader = "pageHeader-module__pageHeader___d7jji";
+export default {
+	pageHeader: pageHeader
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

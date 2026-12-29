@@ -1,0 +1,12 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/views/Legal/legal.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/views/Legal/legal.module.scss"
+const __vite__css = ".legal-module__containerContainer___1AN0b {\n  display: flex;\n  justify-content: center;\n}\n@media screen and (max-width: 768px) {\n  .legal-module__containerContainer___1AN0b {\n    text-align: center;\n    align-items: center;\n  }\n}\n\n.legal-module__container___-hQc2 {\n  width: 95%;\n  margin-top: 20px;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const containerContainer = "legal-module__containerContainer___1AN0b";
+export const container = "legal-module__container___-hQc2";
+export default {
+	containerContainer: containerContainer,
+	container: container
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

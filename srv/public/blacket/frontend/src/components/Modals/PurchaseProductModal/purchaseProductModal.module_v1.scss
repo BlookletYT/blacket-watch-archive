@@ -1,0 +1,24 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/Modals/PurchaseProductModal/purchaseProductModal.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/Modals/PurchaseProductModal/purchaseProductModal.module.scss"
+const __vite__css = ".purchaseProductModal-module__purchaseDetailsContainer___-r3cM {\n  display: flex;\n  flex-direction: column;\n  margin-top: 10px;\n  width: 100%;\n  max-width: 500px;\n  text-align: left;\n}\n.purchaseProductModal-module__purchaseDetailsContainer___-r3cM .purchaseProductModal-module__purchaseDetailsText___yOlI- {\n  opacity: 0.5;\n}\n@media screen and (max-width: 768px) {\n  .purchaseProductModal-module__purchaseDetailsContainer___-r3cM {\n    width: 100%;\n    max-width: unset;\n  }\n}\n\n.purchaseProductModal-module__purchaseDetails___8nDC5 {\n  display: flex;\n  flex-direction: row;\n  justify-content: space-between;\n  margin-top: 5px;\n  margin-bottom: 25px;\n  padding: 5px 10px;\n  border-radius: var(--border-radius);\n  background: var(--background-color);\n}\n@media screen and (max-width: 768px) {\n  .purchaseProductModal-module__purchaseDetails___8nDC5 {\n    width: auto;\n    gap: 10px;\n    flex-direction: column;\n  }\n}\n\n.purchaseProductModal-module__productImage___xFxsM {\n  height: 25px;\n  width: 25px;\n  margin-right: 10px;\n  object-fit: contain;\n}\n\n.purchaseProductModal-module__productCurrencyImage___UEINz {\n  width: 24px;\n  height: 24px;\n  user-select: none;\n  object-fit: contain;\n}\n\n.purchaseProductModal-module__productPrice___k7Mko {\n  display: flex;\n  align-items: center;\n  gap: 2px;\n  text-align: right;\n}\n\n.purchaseProductModal-module__paymentMethodDropdown___TEiUW {\n  width: 100%;\n}\n\n.purchaseProductModal-module__prorationPrice___IfGjJ {\n  color: lightgreen;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const purchaseDetailsContainer = "purchaseProductModal-module__purchaseDetailsContainer___-r3cM";
+export const purchaseDetailsText = "purchaseProductModal-module__purchaseDetailsText___yOlI-";
+export const purchaseDetails = "purchaseProductModal-module__purchaseDetails___8nDC5";
+export const productImage = "purchaseProductModal-module__productImage___xFxsM";
+export const productCurrencyImage = "purchaseProductModal-module__productCurrencyImage___UEINz";
+export const productPrice = "purchaseProductModal-module__productPrice___k7Mko";
+export const paymentMethodDropdown = "purchaseProductModal-module__paymentMethodDropdown___TEiUW";
+export const prorationPrice = "purchaseProductModal-module__prorationPrice___IfGjJ";
+export default {
+	purchaseDetailsContainer: purchaseDetailsContainer,
+	purchaseDetailsText: purchaseDetailsText,
+	purchaseDetails: purchaseDetails,
+	productImage: productImage,
+	productCurrencyImage: productCurrencyImage,
+	productPrice: productPrice,
+	paymentMethodDropdown: paymentMethodDropdown,
+	prorationPrice: prorationPrice
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

@@ -1,0 +1,18 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/Header/header.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/Header/header.module.scss"
+const __vite__css = ".header-module__headerContainer___fDcnT {\n  box-sizing: border-box;\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 55px;\n  z-index: 10;\n}\n\n.header-module__header___f-oMp {\n  display: flex;\n  flex-direction: row;\n  justify-content: space-between;\n  background: rgba(var(--white), 0.1);\n  border-radius: var(--border-radius);\n  margin: 2px 5px;\n}\n\n.header-module__glass___wsI2d {\n  background: rgba(var(--black), 0.2);\n  backdrop-filter: blur(1vh);\n}\n\n.header-module__headerLeft___IBhp4 {\n  color: var(--accent-color);\n  cursor: pointer;\n  font-family: var(--heading-font);\n  font-size: 40px;\n  line-height: 49px;\n  margin-left: 40px;\n  outline: none;\n  text-align: left;\n  text-decoration: none;\n  -webkit-user-select: none;\n  user-select: none;\n}\n@media only screen and (max-width: 600px) {\n  .header-module__headerLeft___IBhp4 {\n    font-size: 25px;\n  }\n}\n\n.header-module__headerRight___UPDrh {\n  color: var(--accent-color);\n  cursor: pointer;\n  font-family: var(--paragraph-font);\n  font-size: 24px;\n  font-weight: 700;\n  line-height: 49px;\n  outline: none;\n  padding-right: 40px;\n  text-align: right;\n  text-decoration: underline;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const headerContainer = "header-module__headerContainer___fDcnT";
+export const header = "header-module__header___f-oMp";
+export const glass = "header-module__glass___wsI2d";
+export const headerLeft = "header-module__headerLeft___IBhp4";
+export const headerRight = "header-module__headerRight___UPDrh";
+export default {
+	headerContainer: headerContainer,
+	header: header,
+	glass: glass,
+	headerLeft: headerLeft,
+	headerRight: headerRight
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

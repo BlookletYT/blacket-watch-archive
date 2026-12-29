@@ -1,0 +1,32 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/stores/ToastStore/toast.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/stores/ToastStore/toast.module.scss"
+const __vite__css = ".toast-module__toastContainer___1dqc3 {\n  position: fixed;\n  top: 65px;\n  right: 0;\n  z-index: 5;\n  display: flex;\n  flex-direction: column;\n  align-items: flex-end;\n  gap: 1rem;\n  animation: toast-module__slideIn___rBAN5 0.3s forwards 1;\n}\n.toast-module__toastContainer___1dqc3[data-closing=true] {\n  animation: toast-module__slideOut___b6BOh 0.3s forwards 1;\n}\n@keyframes toast-module__slideIn___rBAN5 {\n  from {\n    transform: translateX(100%);\n  }\n  to {\n    transform: translateX(0);\n  }\n}\n@keyframes toast-module__slideOut___b6BOh {\n  from {\n    transform: translateX(0);\n  }\n  to {\n    transform: translateX(100%);\n  }\n}\n@media screen and (max-width: 768px) {\n  .toast-module__toastContainer___1dqc3 {\n    top: 55px;\n    width: 100%;\n    right: unset;\n    left: 0;\n    animation: toast-module__slideInMobile___DxOSy 0.3s forwards 1;\n  }\n  .toast-module__toastContainer___1dqc3[data-closing=true] {\n    animation: toast-module__slideOutMobile___VTBel 0.3s forwards 1;\n  }\n  @keyframes toast-module__slideInMobile___DxOSy {\n    from {\n      transform: translateY(-100%);\n    }\n    to {\n      transform: translateY(0);\n    }\n  }\n  @keyframes toast-module__slideOutMobile___VTBel {\n    from {\n      transform: translateY(0);\n    }\n    to {\n      transform: translateY(-100%);\n    }\n  }\n}\n\n.toast-module__toast___yMUCF {\n  padding: 1rem;\n  border-radius: 7px 0 0 7px;\n  background-color: rgba(var(--black), 0.6);\n  box-shadow: 0 0 5px rgba(var(--black), 0.6);\n  color: var(--accent-color);\n  transition: transform 0.2s;\n  display: flex;\n  flex-direction: row;\n  cursor: pointer;\n  min-width: 250px;\n  min-height: 75px;\n}\n@media screen and (max-width: 768px) {\n  .toast-module__toast___yMUCF {\n    border-radius: 0;\n    height: 55px;\n    max-height: 55px;\n    padding: 0 1rem;\n  }\n}\n\n.toast-module__leftSide___05Khp {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n}\n\n.toast-module__rightSide___OShmm {\n  display: flex;\n  flex-direction: column;\n  align-items: flex-start;\n  justify-content: center;\n}\n\n.toast-module__toastHeader___3YGeO {\n  font-size: 25px;\n  font-weight: 700;\n}\n@media screen and (max-width: 768px) {\n  .toast-module__toastHeader___3YGeO {\n    font-size: 15px;\n  }\n}\n\n.toast-module__toastBody___PcXZO {\n  max-width: 300px;\n  font-size: 15px;\n}\n@media screen and (max-width: 768px) {\n  .toast-module__toastBody___PcXZO {\n    font-size: 10px;\n  }\n}\n\n.toast-module__toastIcon___H9JVY {\n  width: 100%;\n  height: 75px;\n  margin-right: 1rem;\n}\n.toast-module__toastIcon___H9JVY > i {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  height: 100%;\n  font-size: 3rem;\n}\n@media screen and (max-width: 768px) {\n  .toast-module__toastIcon___H9JVY {\n    width: 25px;\n    height: 25px;\n  }\n  .toast-module__toastIcon___H9JVY > i {\n    font-size: 2rem;\n  }\n}\n\n.toast-module__toastIconImage___KpT9C {\n  width: 100%;\n  height: 100%;\n  object-fit: contain;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const toastContainer = "toast-module__toastContainer___1dqc3";
+export const slideIn = "toast-module__slideIn___rBAN5";
+export const slideOut = "toast-module__slideOut___b6BOh";
+export const slideInMobile = "toast-module__slideInMobile___DxOSy";
+export const slideOutMobile = "toast-module__slideOutMobile___VTBel";
+export const toast = "toast-module__toast___yMUCF";
+export const leftSide = "toast-module__leftSide___05Khp";
+export const rightSide = "toast-module__rightSide___OShmm";
+export const toastHeader = "toast-module__toastHeader___3YGeO";
+export const toastBody = "toast-module__toastBody___PcXZO";
+export const toastIcon = "toast-module__toastIcon___H9JVY";
+export const toastIconImage = "toast-module__toastIconImage___KpT9C";
+export default {
+	toastContainer: toastContainer,
+	slideIn: slideIn,
+	slideOut: slideOut,
+	slideInMobile: slideInMobile,
+	slideOutMobile: slideOutMobile,
+	toast: toast,
+	leftSide: leftSide,
+	rightSide: rightSide,
+	toastHeader: toastHeader,
+	toastBody: toastBody,
+	toastIcon: toastIcon,
+	toastIconImage: toastIconImage
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

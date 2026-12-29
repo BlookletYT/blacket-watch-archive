@@ -1,0 +1,22 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/views/Store/store.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/views/Store/store.module.scss"
+const __vite__css = ".store-module__rightSide___H-whT {\n  position: fixed;\n  right: 0;\n  top: 0;\n  width: calc(3.5% + 330px);\n  height: 100vh;\n  user-select: none;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  overflow: hidden;\n}\n@media screen and (max-width: 1010px) {\n  .store-module__rightSide___H-whT {\n    display: none;\n  }\n}\n\n.store-module__rightSideStore___DXaA6 {\n  position: absolute;\n  height: 400px;\n}\n\n.store-module__rightSideBlook___9PJWG {\n  position: absolute;\n  margin-top: 90px;\n  margin-left: 30px;\n  width: 70px;\n  height: 85px;\n  transform: rotate(10deg);\n}\n\n.store-module__container___9kfu6 {\n  display: flex;\n  margin: 3% 0 35px 1%;\n  width: calc(95% - 330px);\n  padding-bottom: 20px;\n  gap: 20px;\n  flex-direction: column;\n}\n@media screen and (max-width: 1010px) {\n  .store-module__container___9kfu6 {\n    margin: 15% 5% 35px;\n    width: 90%;\n  }\n}\n\n.store-module__headerContainer___uusdW {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  flex-direction: column;\n  margin-top: 30px;\n  margin-bottom: 20px;\n  width: 100%;\n  text-align: center;\n}\n@media screen and (max-width: 768px) {\n  .store-module__headerContainer___uusdW {\n    display: none;\n  }\n}\n\n.store-module__headerBigText___zuxOB {\n  font-size: 3rem;\n  font-family: var(--heading-font);\n  width: 95%;\n  height: 50px;\n}\n@media screen and (max-width: 768px) {\n  .store-module__headerBigText___zuxOB {\n    font-size: 1.5rem;\n  }\n}\n\n.store-module__headerSmallText___giL8p {\n  font-size: 1.5rem;\n  opacity: 0.5;\n  width: 90%;\n  margin-top: 10px;\n}\n@media screen and (max-width: 768px) {\n  .store-module__headerSmallText___giL8p {\n    font-size: 1rem;\n  }\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const rightSide = "store-module__rightSide___H-whT";
+export const rightSideStore = "store-module__rightSideStore___DXaA6";
+export const rightSideBlook = "store-module__rightSideBlook___9PJWG";
+export const container = "store-module__container___9kfu6";
+export const headerContainer = "store-module__headerContainer___uusdW";
+export const headerBigText = "store-module__headerBigText___zuxOB";
+export const headerSmallText = "store-module__headerSmallText___giL8p";
+export default {
+	rightSide: rightSide,
+	rightSideStore: rightSideStore,
+	rightSideBlook: rightSideBlook,
+	container: container,
+	headerContainer: headerContainer,
+	headerBigText: headerBigText,
+	headerSmallText: headerSmallText
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

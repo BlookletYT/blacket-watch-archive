@@ -1,0 +1,14 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/Pack3D/pack3D.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/Pack3D/pack3D.module.scss"
+const __vite__css = ".pack3D-module__container___4JEV5 {\n  position: relative;\n  width: 100%;\n  height: 100%;\n  -webkit-user-select: none;\n  user-select: none;\n  -webkit-touch-callout: none;\n  -webkit-tap-highlight-color: transparent;\n}\n\n.pack3D-module__canvas___L-W0N {\n  display: block;\n  width: 100%;\n  height: 100%;\n}\n\n.pack3D-module__loader___R9sRe {\n  position: absolute;\n  inset: 0;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  pointer-events: none;\n  content-visibility: auto;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const container = "pack3D-module__container___4JEV5";
+export const canvas = "pack3D-module__canvas___L-W0N";
+export const loader = "pack3D-module__loader___R9sRe";
+export default {
+	container: container,
+	canvas: canvas,
+	loader: loader
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))

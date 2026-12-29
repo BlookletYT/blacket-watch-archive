@@ -1,0 +1,12 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/Container/LabeledContainer/labeledContainer.module.scss");import { updateStyle as __vite__updateStyle, removeStyle as __vite__removeStyle } from "/@vite/client"
+const __vite__id = "/srv/public/blacket/frontend/src/components/Container/LabeledContainer/labeledContainer.module.scss"
+const __vite__css = ".labeledContainer-module__containerHeader___d86V8 {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  justify-content: flex-start;\n  margin-bottom: 3px;\n}\n.labeledContainer-module__containerHeader___d86V8 > i {\n  padding-right: 10px;\n  font-size: 28px;\n  color: var(--accent-color);\n  opacity: 0.5;\n}\n.labeledContainer-module__containerHeader___d86V8 > div {\n  font-size: 30px;\n  font-weight: 700;\n}\n\n.labeledContainer-module__containerDivider___mV5C2 {\n  border-radius: var(--border-radius);\n  width: 100%;\n  height: 5px;\n  background: var(--accent-color);\n  opacity: 0.1;\n  margin: 5px 0 10px 0;\n}"
+__vite__updateStyle(__vite__id, __vite__css)
+export const containerHeader = "labeledContainer-module__containerHeader___d86V8";
+export const containerDivider = "labeledContainer-module__containerDivider___mV5C2";
+export default {
+	containerHeader: containerHeader,
+	containerDivider: containerDivider
+};
+
+import.meta.hot.prune(() => __vite__removeStyle(__vite__id))
