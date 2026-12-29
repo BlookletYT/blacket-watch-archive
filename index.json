@@ -8638,5 +8638,189 @@
    "hash": "W/\"97693-1797297433215\"",
    "at": 1798577836872
   }
+ ],
+ "dev-build.blacket.org/static/icons/arrow.svg": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/arrow_v1.svg",
+   "hash": "W/\"6b30832e-dc\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/actions/use.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/actions/use_v1.png",
+   "hash": "\"6b30832e-8b62\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/rarities/common.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/rarities/common_v1.png",
+   "hash": "\"6b30832e-17d08\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/dashboard/guild.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/dashboard/guild_v1.png",
+   "hash": "\"6b30832e-19df1\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/rarities/epic.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/rarities/epic_v1.png",
+   "hash": "\"6b30832e-1e6fa\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/rarities/chroma.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/rarities/chroma_v1.png",
+   "hash": "\"6b30832e-21628\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/font.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/font_v1.png",
+   "hash": "\"6b30832e-34cd7\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/question.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/question_v1.png",
+   "hash": "\"6b30832e-15dc1\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/rarities/legendary.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/rarities/legendary_v1.png",
+   "hash": "\"6b30832e-223e4\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/rarities/iridescent.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/rarities/iridescent_v1.png",
+   "hash": "\"6b30832e-d58d\"",
+   "at": 1798578613408
+  }
+ ],
+ "static/models/pack-seel.png": [
+  {
+   "v": 1,
+   "file": "static/models/pack-seel_v1.png",
+   "hash": "W/\"2010204-1794801113116\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/rarities/mythical.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/rarities/mythical_v1.png",
+   "hash": "\"6b30832e-1cecd\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/rarities/uncommon.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/rarities/uncommon_v1.png",
+   "hash": "\"6b30832e-1a341\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/rarities/supreme.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/rarities/supreme_v1.png",
+   "hash": "\"6b30832e-19ff3\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/rarities/rare.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/rarities/rare_v1.png",
+   "hash": "\"6b30832e-17d9d\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/modal-background.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/modal-background_v1.png",
+   "hash": "\"6b30832e-23e1\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/rarities/unique.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/rarities/unique_v1.png",
+   "hash": "\"6b30832e-1fa54\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/warning.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/warning_v1.png",
+   "hash": "\"6b30832e-ee04\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/icons/success.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/icons/success_v1.png",
+   "hash": "\"6b30832e-1611b\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/market/pack-top-end.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/market/pack-top-end_v1.png",
+   "hash": "\"6b30832e-32c9f\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/yapbot.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/yapbot_v1.png",
+   "hash": "\"6b30832e-1fe62\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/zoey/sign.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/zoey/sign_v1.png",
+   "hash": "\"6b30832e-525ec\"",
+   "at": 1798578613408
+  }
+ ],
+ "dev-build.blacket.org/static/models/pack-seel.png": [
+  {
+   "v": 1,
+   "file": "dev-build.blacket.org/static/models/pack-seel_v1.png",
+   "hash": "\"6b30832e-1eac5c\"",
+   "at": 1798578613408
+  }
  ]
 }
