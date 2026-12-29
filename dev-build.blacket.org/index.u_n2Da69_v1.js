@@ -1,1 +1,0 @@
-import{j as t,c as e}from"./index.BJU3SOga.js";function l({className:l="",children:n,...o}){return t.jsx("div",{className:e(["littleButton-module__littleButton___brL-m",l]),role:"button",...o,children:n})}export{l as L};
