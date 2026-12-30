@@ -37,6 +37,12 @@
    "file": "index_v1.html",
    "hash": "008e3e0866b51dfd",
    "at": 1798577836872
+  },
+  {
+   "v": 2,
+   "file": "index_v2.html",
+   "hash": "8b2f3ad5c6ca1808",
+   "at": 1798648102131
   }
  ],
  "src/window.ts": [
